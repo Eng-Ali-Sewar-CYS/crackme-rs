@@ -1,0 +1,14 @@
+[package]
+name = "crackme-rs"
+version = "0.1.0"
+edition = "2021"
+description = "A small reverse-engineering crackme in Rust: find the valid license key (3 validation stages)"
+license = "MIT"
+repository = "https://github.com/Eng-Ali-Sewar-CYS/crackme-rs"
+
+[dependencies]
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
