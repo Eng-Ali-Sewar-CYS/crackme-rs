@@ -1,7 +1,7 @@
 # crackme-rs
 
 [![CI](https://github.com/Eng-Ali-Sewar-CYS/crackme-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/Eng-Ali-Sewar-CYS/crackme-rs/actions)
-![Rust](https://img.shields.io/badge/rust-1.75%2B-orange)
+![Rust](https://img.shields.io/badge/rust-stable-orange)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 ![Level](https://img.shields.io/badge/difficulty-beginner%20→%20intermediate-yellow)
 
@@ -61,8 +61,12 @@ easy to verify but requires you to read the assembly.
 
 ## Tests
 
+Use the current stable Rust toolchain and Python 3 (the smoke tests use local fixtures only).
+
 ```bash
-cargo test
+cargo test --locked
+cargo build --locked --release
+python3 tests/smoke.py target/release/crackme-rs
 ```
 
 3 unit tests: base-36 decoding, invalid input rejection, and the known key

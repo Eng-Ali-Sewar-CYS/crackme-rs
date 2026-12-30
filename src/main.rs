@@ -31,7 +31,7 @@ const GLOBAL_MOD: u32 = 65521;
 const HINT: &str = "\
 Hint:
   * The key looks like XXXX-XXXX-XXXX-XXXX, characters from A-Z0-9.
-  * Each group is a base-36 number (A=10, B=11, ... Z=35, 0-9=0-9).
+  * Each group is a base-36 number (A=0, B=1, ... Z=25, 0=26, ... 9=35).
   * Every group is checked against an obfuscated constant.
     The constants in the binary are XORed with a fixed mask — look for it.
   * The per-group transform is reversible: find the multiplier and the
